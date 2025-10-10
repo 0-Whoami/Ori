@@ -8,7 +8,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "6e29c5cc-720c-40f1-8caf-05673a7c5f1b")
+		(uuid "d0b14612-5f6f-4b48-baf6-02def1205397")
 		(effects
 			(font
 				(size 1 1)
@@ -21,7 +21,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "729f8dc1-5b33-4f52-a684-424d7bceb06e")
+		(uuid "d5ab331c-5be3-4524-b90a-6e213caff224")
 		(effects
 			(font
 				(size 1 1)
@@ -34,7 +34,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4768ae14-8067-473b-8c78-eb76841a76a2")
+		(uuid "f5feb871-71e7-4710-a958-bfae8503a711")
 		(effects
 			(font
 				(size 1 1)
@@ -47,7 +47,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6b29e932-638b-4c02-9fa6-b600cf118745")
+		(uuid "9b0818fb-9bbe-418e-ad82-8194460a11e0")
 		(effects
 			(font
 				(size 1 1)
@@ -180,16 +180,18 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "fa1a1a75-4b62-4330-a977-cb5f76c76c22")
 	)
-	(pad "AA1" smd circle
+	(pad "AA1" smd oval
 		(at -5.5 4.5)
-		(size 0.25 0.25)
+		(size 0.25 0.21)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
 		(uuid "3ae2cdde-86e8-462e-b39a-d4bd156ae3c4")
 	)
-	(pad "AA2" smd circle
+	(pad "AA2" smd oval
 		(at -5 4.5)
-		(size 0.25 0.25)
+		(size 0.25 0.21)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
 		(uuid "7226e3cc-b7da-4eaf-922d-46bd62f31442")
 	)
 	(pad "AA3" smd circle
@@ -246,10 +248,11 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "a44ffd1b-5068-4f4d-aed7-de6951f9ced9")
 	)
-	(pad "AA12" smd circle
+	(pad "AA12" smd oval
 		(at 0 4.5)
-		(size 0.25 0.25)
+		(size 0.2 0.25)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
 		(uuid "cdbd7ae7-a5c6-4287-8a91-41dd0846470c")
 	)
 	(pad "AA13" smd circle
@@ -320,19 +323,19 @@
 	)
 	(pad "AB1" smd circle
 		(at -5.5 5)
-		(size 0.25 0.25)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "ffa4d43b-c763-432a-9841-966b5597c4bb")
 	)
 	(pad "AB2" smd circle
 		(at -5 5)
-		(size 0.25 0.25)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "068891ac-e569-408a-8474-102220a63040")
 	)
 	(pad "AB3" smd circle
 		(at -4.5 5)
-		(size 0.25 0.25)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "eda41dda-2c1f-4e20-babd-b3cb7ac3d1f2")
 	)
@@ -384,16 +387,18 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "8944e63a-5b38-4ac3-a230-21873c0f42ac")
 	)
-	(pad "AB12" smd circle
+	(pad "AB12" smd oval
 		(at 0 5)
-		(size 0.25 0.25)
+		(size 0.2 0.25)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
 		(uuid "0ccc3952-bc1d-42ba-8be6-d258231b7628")
 	)
-	(pad "AB13" smd circle
+	(pad "AB13" smd oval
 		(at 0.5 5)
-		(size 0.25 0.25)
+		(size 0.2 0.25)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
 		(uuid "fb88069d-5724-41de-9a9e-9ef784f2970a")
 	)
 	(pad "AB14" smd circle
@@ -426,16 +431,18 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "75696a93-1595-443c-8120-fa88fbb6137e")
 	)
-	(pad "AB19" smd circle
+	(pad "AB19" smd oval
 		(at 3.5 5)
-		(size 0.25 0.25)
+		(size 0.2 0.25)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
 		(uuid "117be417-325f-43e4-9ddb-dbaa83482f8d")
 	)
-	(pad "AB20" smd circle
+	(pad "AB20" smd oval
 		(at 4 5)
-		(size 0.25 0.25)
+		(size 0.2 0.25)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
 		(uuid "539dddbe-3330-45b3-99f0-4c1c6faf6370")
 	)
 	(pad "AB22" smd circle
@@ -452,20 +459,22 @@
 	)
 	(pad "AC1" smd circle
 		(at -5.5 5.5)
-		(size 0.25 0.25)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "0acf692d-ff00-4aae-8617-af7b558e357a")
 	)
-	(pad "AC2" smd circle
+	(pad "AC2" smd oval
 		(at -5 5.5)
-		(size 0.25 0.25)
+		(size 0.21 0.25)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
 		(uuid "7af49e10-21cc-45ed-b310-c9ba35e2a12a")
 	)
-	(pad "AC3" smd circle
+	(pad "AC3" smd oval
 		(at -4.5 5.5)
-		(size 0.25 0.25)
+		(size 0.21 0.25)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
 		(uuid "d3f1b0ed-a7f9-4894-8a87-c0cf1c4017e5")
 	)
 	(pad "AC5" smd circle
@@ -492,10 +501,11 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "d2c9644c-27ed-40ed-beca-302249f7fb24")
 	)
-	(pad "AC13" smd circle
+	(pad "AC13" smd oval
 		(at 0.5 5.5)
-		(size 0.25 0.25)
+		(size 0.2 0.25)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
 		(uuid "72a2ac3d-9472-4c5f-8d46-74794734d0a9")
 	)
 	(pad "AC15" smd circle
@@ -510,10 +520,11 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "f0648617-d5d7-4173-a566-cd8c7680157b")
 	)
-	(pad "AC19" smd circle
+	(pad "AC19" smd oval
 		(at 3.5 5.5)
-		(size 0.25 0.25)
+		(size 0.2 0.25)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
 		(uuid "1e12edc1-56e3-41fa-a170-28d092fe01b8")
 	)
 	(pad "AC21" smd circle
@@ -2076,10 +2087,11 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "291de382-e11f-4db6-bbe1-10e766794d42")
 	)
-	(pad "Y2" smd circle
+	(pad "Y2" smd oval
 		(at -5 4)
-		(size 0.25 0.25)
+		(size 0.25 0.21)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
 		(uuid "dd2e23c0-07ef-4f83-bb3e-dbfa3395c8d4")
 	)
 	(pad "Y3" smd circle
