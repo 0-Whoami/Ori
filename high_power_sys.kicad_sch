@@ -5,39 +5,9 @@
 	(uuid "f15df351-21e4-4c83-b872-e5383bcf05be")
 	(paper "A4")
 	(lib_symbols)
-	(wire
-		(pts
-			(xy 79.502 66.04) (xy 82.042 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31ddd366-61c5-4b26-9ddd-0dd118d17fa5")
-	)
-	(wire
-		(pts
-			(xy 79.502 47.752) (xy 79.502 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "400cc8ec-0fc0-469f-a8ed-682239d1ba12")
-	)
-	(wire
-		(pts
-			(xy 71.12 47.752) (xy 79.502 47.752)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b783e8a-fab8-4b68-adf5-961aa2ed7458")
-	)
 	(hierarchical_label "DCDC2"
 		(shape input)
-		(at 51.562 43.942 180)
+		(at 51.308 40.894 180)
 		(effects
 			(font
 				(size 1.25 1.25)
@@ -59,7 +29,7 @@
 	)
 	(hierarchical_label "DCDC3"
 		(shape input)
-		(at 51.562 45.974 180)
+		(at 51.308 42.926 180)
 		(effects
 			(font
 				(size 1.25 1.25)
@@ -144,17 +114,6 @@
 			(justify left)
 		)
 		(uuid "381c430a-3bce-4131-8874-726537707ebc")
-	)
-	(hierarchical_label "FB1"
-		(shape output)
-		(at 71.12 42.164 0)
-		(effects
-			(font
-				(size 1.25 1.25)
-			)
-			(justify left)
-		)
-		(uuid "43c14969-81cd-42ee-9a9a-abc17015685b")
 	)
 	(hierarchical_label "EMMC_D0"
 		(shape bidirectional)
@@ -312,7 +271,7 @@
 	)
 	(hierarchical_label "DCDC1"
 		(shape input)
-		(at 51.562 41.91 180)
+		(at 51.308 38.862 180)
 		(effects
 			(font
 				(size 1.25 1.25)
@@ -323,7 +282,7 @@
 	)
 	(hierarchical_label "LDO3"
 		(shape input)
-		(at 51.562 52.07 180)
+		(at 51.308 49.022 180)
 		(effects
 			(font
 				(size 1.25 1.25)
@@ -334,7 +293,7 @@
 	)
 	(hierarchical_label "LDO1"
 		(shape input)
-		(at 51.562 48.006 180)
+		(at 51.308 44.958 180)
 		(effects
 			(font
 				(size 1.25 1.25)
@@ -353,28 +312,6 @@
 			(justify right)
 		)
 		(uuid "a4e9ca31-0c28-4b25-b858-13afb7db2512")
-	)
-	(hierarchical_label "RTC_LDO"
-		(shape input)
-		(at 51.562 37.338 180)
-		(effects
-			(font
-				(size 1.25 1.25)
-			)
-			(justify right)
-		)
-		(uuid "ac9b84d3-8967-40bc-9233-a37db7150706")
-	)
-	(hierarchical_label "CPUSLDO"
-		(shape input)
-		(at 51.562 39.878 180)
-		(effects
-			(font
-				(size 1.25 1.25)
-			)
-			(justify right)
-		)
-		(uuid "acc4fd75-ec98-4208-9d76-9bf792a90b33")
 	)
 	(hierarchical_label "DSI_CKP"
 		(shape output)
@@ -411,7 +348,7 @@
 	)
 	(hierarchical_label "LDO2"
 		(shape input)
-		(at 51.562 50.292 180)
+		(at 51.308 47.244 180)
 		(effects
 			(font
 				(size 1.25 1.25)
@@ -485,17 +422,6 @@
 			(justify left)
 		)
 		(uuid "f8ed2aa4-e233-4cb7-b8d5-8c0a3b5aacd0")
-	)
-	(hierarchical_label "FB2"
-		(shape output)
-		(at 71.12 44.704 0)
-		(effects
-			(font
-				(size 1.25 1.25)
-			)
-			(justify left)
-		)
-		(uuid "fb308bd2-7432-493c-b8a5-052ed06d36c8")
 	)
 	(sheet
 		(at 49.276 103.378)
@@ -855,18 +781,8 @@
 				(justify left top)
 			)
 		)
-		(pin "CPUSLDO" input
-			(at 51.562 39.878 180)
-			(uuid "4479bb39-77fb-406c-9e8e-43859a5cb15a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "DCDC1" input
-			(at 51.562 41.91 180)
+			(at 51.562 38.862 180)
 			(uuid "118bfb71-9b97-405a-ada9-20b647388a8b")
 			(effects
 				(font
@@ -876,7 +792,7 @@
 			)
 		)
 		(pin "DCDC2" input
-			(at 51.562 43.942 180)
+			(at 51.562 40.894 180)
 			(uuid "8eb0590b-ff0d-421d-9b78-ea543e840e31")
 			(effects
 				(font
@@ -886,7 +802,7 @@
 			)
 		)
 		(pin "DCDC3" input
-			(at 51.562 45.974 180)
+			(at 51.562 42.926 180)
 			(uuid "51951605-d6ad-4705-97fd-e982c4eb2663")
 			(effects
 				(font
@@ -895,28 +811,8 @@
 				(justify left)
 			)
 		)
-		(pin "FB1" output
-			(at 71.12 42.164 0)
-			(uuid "956536c2-3edf-4f83-a9c9-7bd0b440f1c2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "FB2" output
-			(at 71.12 44.704 0)
-			(uuid "88871526-07ef-4b4c-b7f2-926b5a128f0a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "LDO1" input
-			(at 51.562 48.006 180)
+			(at 51.562 44.958 180)
 			(uuid "2255e957-20fb-4480-a374-cfb38c20e9e5")
 			(effects
 				(font
@@ -926,7 +822,7 @@
 			)
 		)
 		(pin "LDO2" input
-			(at 51.562 50.292 180)
+			(at 51.562 47.244 180)
 			(uuid "0b8277a8-f572-4dd2-b802-0ee575a93c40")
 			(effects
 				(font
@@ -936,33 +832,13 @@
 			)
 		)
 		(pin "LDO3" input
-			(at 51.562 52.07 180)
+			(at 51.562 49.022 180)
 			(uuid "c58f53ee-1e04-4ba1-b2cb-f14f7a651520")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-		(pin "RTC_LDO" input
-			(at 51.562 37.338 180)
-			(uuid "00e8ee47-220c-4b24-951c-1181036ad27c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "VCC_DRAM" output
-			(at 71.12 47.752 0)
-			(uuid "dc0294e0-91db-44e0-9f56-4efac34140b4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 		(pin "EMMC_LDO1" input
@@ -978,6 +854,16 @@
 		(pin "EMMC_LDO2" input
 			(at 51.562 58.42 180)
 			(uuid "d03911f8-3330-467a-980b-a3a3441a166e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LDO4" input
+			(at 51.562 51.054 180)
+			(uuid "24e93c37-f25a-4e9f-9438-282f3f027fd2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1025,16 +911,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(pin "VCC_DRAM" input
-			(at 82.042 66.04 180)
-			(uuid "24b4e527-8c75-42b1-86ac-acd82e6af47a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "EMMC_CK" input
